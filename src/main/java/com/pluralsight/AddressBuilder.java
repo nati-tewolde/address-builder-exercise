@@ -10,16 +10,12 @@ public class AddressBuilder {
         String name = input.nextLine();
 
         StringBuilder address = new StringBuilder();
-        address.append("\n");
-        address.append(name);
-        address.append("\n\n");
+        address.append("\n").append(name).append("\n\n");
 
         System.out.print("\nBilling Street: ");
         String billingStreet = input.nextLine();
 
-        address.append("Billing Address: \n");
-        address.append(billingStreet);
-        address.append("\n");
+        address.append("Billing Address: \n").append(billingStreet).append("\n");
 
         System.out.print("Billing City: ");
         String billingCity = input.nextLine();
@@ -29,22 +25,17 @@ public class AddressBuilder {
         System.out.print("Billing State: ");
         String billingState = input.nextLine();
 
-        address.append(", ");
-        address.append(billingState);
+        address.append(", ").append(billingState);
 
         System.out.print("Billing Zip: ");
         String billingZip = input.nextLine();
 
-        address.append(" ");
-        address.append(billingZip);
-        address.append("\n\n");
+        address.append(" ").append(billingZip).append("\n\n");
 
         System.out.print("\nShipping Street: ");
         String shippingStreet = input.nextLine();
 
-        address.append("Shipping Address: \n");
-        address.append(shippingStreet);
-        address.append("\n");
+        address.append("Shipping Address: \n").append(shippingStreet).append("\n");
 
         System.out.print("Shipping City: ");
         String shippingCity = input.nextLine();
@@ -54,15 +45,12 @@ public class AddressBuilder {
         System.out.print("Shipping State: ");
         String shippingState = input.nextLine();
 
-        address.append(", ");
-        address.append(shippingState);
+        address.append(", ").append(shippingState);
 
         System.out.print("Shipping Zip: ");
         String shippingZip = input.nextLine();
 
-        address.append(" ");
-        address.append(shippingZip);
-        address.append("\n");
+        address.append(" ").append(shippingZip).append("\n");
 
         String fullAddress = address.toString();
         System.out.println(fullAddress);
